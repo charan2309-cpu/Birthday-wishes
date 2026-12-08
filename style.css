@@ -1,7 +1,7 @@
 
 /* =====================================
    AISHU BIRTHDAY WEBSITE
-   PREMIUM BLACK & GOLD THEME
+   PREMIUM BLACK & GOLD DESIGN
 ===================================== */
 
 * {
@@ -25,14 +25,14 @@ html {
 body {
   min-height: 100vh;
   background:
-    radial-gradient(circle at top, #30220d 0%, transparent 40%),
-    linear-gradient(135deg, #090807, #171006, #090807);
+    radial-gradient(ellipse at top, #30220d 0%, transparent 55%),
+    #090807;
   color: var(--white);
   font-family: Georgia, "Times New Roman", serif;
   overflow-x: hidden;
 }
 
-/* HIDE ELEMENTS */
+/* HIDDEN ELEMENTS */
 
 .hidden {
   display: none !important;
@@ -43,109 +43,173 @@ body {
 .sparkle-layer {
   position: fixed;
   inset: 0;
-  pointer-events: none;
   z-index: 0;
+  pointer-events: none;
   background-image:
     radial-gradient(#f7e4a5 1px, transparent 1px),
     radial-gradient(#d9b45c 1px, transparent 1px);
   background-size: 70px 70px, 110px 110px;
   background-position: 0 0, 35px 35px;
-  opacity: 0.18;
+  opacity: 0.13;
 }
 
-/* MAIN PAGE */
+/* MAIN PAGE - OUTER GOLD BORDER */
 
 .page {
   position: relative;
   z-index: 1;
-  width: 100%;
-  max-width: 1100px;
-  margin: auto;
-  padding: 30px 20px;
+  width: calc(100% - 40px);
+  max-width: 1165px;
+  min-height: calc(100vh - 28px);
+  margin: 14px auto;
+  padding: 30px 25px;
+  border: 1px solid rgba(217, 180, 92, 0.65);
+  border-radius: 26px;
+  background: rgba(9, 8, 7, 0.72);
+  box-shadow: 0 0 35px rgba(217, 180, 92, 0.06);
 }
 
 /* HERO SECTION */
 
 .hero {
-  min-height: 90vh;
+  min-height: calc(100vh - 90px);
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 50px 15px;
+  padding: 35px 15px;
 }
 
-.eyebrow,
-.section-kicker {
-  color: var(--pale-gold);
+.eyebrow {
+  color: var(--gold);
+  font-family: Arial, sans-serif;
+  font-size: 13px;
   letter-spacing: 5px;
-  font-size: 12px;
-  text-transform: uppercase;
-  margin-bottom: 20px;
+  margin-bottom: 48px;
 }
 
 .crown {
-  font-size: 48px;
-  margin-bottom: 15px;
+  color: var(--pale-gold);
+  font-size: 58px;
+  line-height: 1;
+  margin-bottom: 30px;
+  text-shadow: 0 0 25px rgba(255, 215, 100, 0.7);
   animation: bob 3s ease-in-out infinite;
 }
 
-h1 {
+.small-heading {
   color: var(--pale-gold);
-  font-size: clamp(42px, 8vw, 85px);
-  font-weight: normal;
-  text-shadow: 0 0 25px rgba(217, 180, 92, 0.45);
-  margin-bottom: 20px;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  letter-spacing: 9px;
+  margin-bottom: 3px;
 }
+
+.hero h1 {
+  color: var(--gold);
+  font-size: clamp(75px, 11vw, 135px);
+  font-weight: normal;
+  line-height: 1.15;
+  text-shadow: 0 0 30px rgba(217, 180, 92, 0.25);
+  margin-bottom: 25px;
+}
+
+.hero h1 span {
+  color: var(--pale-gold);
+}
+
+/* GOLD ORNAMENT */
 
 .ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  width: 250px;
+  margin: 5px auto 28px;
   color: var(--gold);
-  font-size: 25px;
-  letter-spacing: 12px;
-  margin: 15px 0;
+  font-size: 20px;
 }
+
+.ornament i {
+  display: block;
+  width: 95px;
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--gold)
+  );
+}
+
+.ornament i:last-child {
+  background: linear-gradient(
+    to left,
+    transparent,
+    var(--gold)
+  );
+}
+
+/* INTRO TEXT */
 
 .intro {
-  max-width: 650px;
-  color: #e8d9b7;
-  font-size: 18px;
-  line-height: 1.8;
-  margin: 15px auto;
+  max-width: 700px;
+  color: #e8dfcb;
+  font-size: 20px;
+  font-weight: bold;
+  line-height: 1.7;
+  margin: 0 auto 20px;
 }
 
+/* CAKE */
+
 .cake {
-  font-size: 65px;
-  margin: 20px 0;
+  font-size: 78px;
+  margin: 15px 0 22px;
   animation: bob 3s ease-in-out infinite;
 }
 
+/* DEDICATION */
+
 .dedication {
-  color: var(--pale-gold);
-  font-size: 20px;
-  margin: 15px 0;
+  color: var(--gold);
+  font-size: 22px;
+  letter-spacing: 0.5px;
+  margin-bottom: 7px;
 }
 
-/* BUTTON */
+/* SURPRISE BUTTON */
 
 .gold-button {
   border: 1px solid var(--pale-gold);
-  border-radius: 35px;
-  padding: 16px 35px;
+  border-radius: 50px;
+  padding: 23px 34px;
   margin-top: 25px;
-  background: linear-gradient(135deg, #f7e4a5, #b88a32);
-  color: #171006;
-  font-size: 14px;
+  background: linear-gradient(
+    110deg,
+    #fff0b5,
+    #d9ad4b,
+    #b88a32
+  );
+  color: #100d06;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
   font-weight: bold;
-  letter-spacing: 2px;
+  letter-spacing: 1.5px;
   cursor: pointer;
-  box-shadow: 0 0 25px rgba(217, 180, 92, 0.35);
-  transition: 0.3s ease;
+  box-shadow: 0 0 30px rgba(217, 180, 92, 0.2);
+  transition: all 0.3s ease;
+}
+
+.gold-button span {
+  font-size: 20px;
+  margin-left: 8px;
 }
 
 .gold-button:hover {
   transform: translateY(-4px);
-  box-shadow: 0 0 35px rgba(255, 215, 100, 0.7);
+  box-shadow: 0 0 35px rgba(255, 215, 100, 0.55);
 }
 
 .gold-button:disabled {
@@ -153,82 +217,103 @@ h1 {
   cursor: default;
 }
 
-/* SCROLL TEXT */
+/* SCROLL NOTE */
 
 .scroll-note {
-  color: var(--muted-gold);
-  font-size: 13px;
-  letter-spacing: 3px;
-  margin-top: 35px;
+  color: #9c8b69;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  letter-spacing: 1px;
+  margin-top: 27px;
 }
 
-/* MESSAGE CARD */
+/* BIRTHDAY MESSAGE CARD */
 
 .message-card {
-  max-width: 800px;
-  margin: 50px auto;
-  padding: 45px 30px;
+  max-width: 820px;
+  margin: 55px auto;
+  padding: 50px 35px;
   text-align: center;
-  border: 1px solid rgba(217, 180, 92, 0.4);
+  border: 1px solid rgba(217, 180, 92, 0.55);
   border-radius: 20px;
-  background: rgba(25, 18, 8, 0.85);
+  background: linear-gradient(
+    145deg,
+    rgba(35, 25, 10, 0.95),
+    rgba(12, 10, 7, 0.96)
+  );
   box-shadow: 0 0 35px rgba(217, 180, 92, 0.12);
+}
+
+.section-kicker {
+  color: var(--gold);
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 5px;
+  margin-bottom: 22px;
 }
 
 .message-card h2 {
   color: var(--pale-gold);
-  font-size: 32px;
+  font-size: 38px;
   font-weight: normal;
   margin-bottom: 25px;
 }
 
 .message-card p {
   color: #eee1c6;
-  font-size: 17px;
+  font-size: 18px;
   line-height: 1.9;
-  margin: 15px 0;
+  margin: 18px 0;
 }
 
-.small-heading {
+.message-card .gold-quote {
+  color: var(--pale-gold);
+  font-size: 20px;
+  margin-top: 28px;
+}
+
+.signature {
   color: var(--gold);
-  font-size: 13px;
-  letter-spacing: 4px;
-  text-transform: uppercase;
-  margin-bottom: 20px;
+  font-size: 16px;
+  letter-spacing: 1px;
+  margin-top: 30px;
 }
 
 /* MEMORIES SECTION */
 
 .memories {
-  padding: 70px 10px;
+  padding: 75px 10px;
   text-align: center;
 }
 
 .memories h2 {
   color: var(--pale-gold);
-  font-size: 36px;
+  font-size: 40px;
   font-weight: normal;
-  margin-bottom: 15px;
+  margin-bottom: 18px;
 }
 
-.memories p {
+.gallery-intro {
   color: #d9c8a4;
+  font-size: 17px;
   line-height: 1.8;
 }
+
+/* PHOTO GRID */
 
 .photo-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 25px;
+  gap: 28px;
   max-width: 850px;
-  margin: 35px auto;
+  margin: 40px auto;
 }
 
 .photo-frame {
   position: relative;
   padding: 10px;
   border: 1px solid var(--gold);
-  border-radius: 12px;
+  border-radius: 13px;
   background: #171006;
   box-shadow: 0 0 20px rgba(217, 180, 92, 0.15);
   overflow: hidden;
@@ -237,23 +322,28 @@ h1 {
 
 .photo-frame:hover {
   transform: translateY(-6px);
-  box-shadow: 0 0 25px rgba(255, 215, 100, 0.35);
+  box-shadow: 0 0 30px rgba(255, 215, 100, 0.35);
 }
 
 .photo-frame img {
   display: block;
   width: 100%;
-  height: 320px;
+  height: 330px;
   object-fit: cover;
-  border-radius: 7px;
+  border-radius: 8px;
   cursor: pointer;
 }
 
-.photo-frame span {
-  display: block;
-  color: var(--pale-gold);
-  padding: 14px 5px 5px;
-  font-size: 15px;
+/* FOOTER */
+
+footer {
+  text-align: center;
+  color: var(--gold);
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 5px;
+  padding: 35px 10px 20px;
+  border-top: 1px solid rgba(217, 180, 92, 0.25);
 }
 
 /* LIGHTBOX */
@@ -266,7 +356,7 @@ h1 {
   align-items: center;
   justify-content: center;
   padding: 25px;
-  background: rgba(0, 0, 0, 0.95);
+  background: rgba(0, 0, 0, 0.96);
 }
 
 .lightbox img {
@@ -283,31 +373,10 @@ h1 {
   top: 20px;
   right: 30px;
   color: var(--pale-gold);
-  font-size: 40px;
+  font-size: 45px;
   cursor: pointer;
   background: none;
   border: none;
-}
-
-/* CLOSING SECTION */
-
-.closing {
-  text-align: center;
-  padding: 65px 15px;
-  border-top: 1px solid rgba(217, 180, 92, 0.3);
-}
-
-.closing h2 {
-  color: var(--pale-gold);
-  font-size: 35px;
-  font-weight: normal;
-  margin-bottom: 20px;
-}
-
-.closing p {
-  color: #e8d9b7;
-  font-size: 17px;
-  line-height: 1.8;
 }
 
 /* GOLD SPRINKLES */
@@ -321,7 +390,6 @@ h1 {
   border-radius: 2px;
   opacity: 1;
   box-shadow: 0 0 12px #FFD700;
-  animation: goldenFall 4s linear forwards;
   will-change: transform, opacity;
 }
 
@@ -349,42 +417,75 @@ h1 {
   }
 }
 
-@keyframes drift {
-  0% {
-    transform: translateY(0);
-  }
-
-  50% {
-    transform: translateY(-10px);
-  }
-
-  100% {
-    transform: translateY(0);
-  }
-}
-
 /* MOBILE RESPONSIVE */
 
 @media (max-width: 600px) {
   .page {
-    padding: 15px;
+    width: calc(100% - 16px);
+    margin: 8px auto;
+    padding: 15px 12px;
+    border-radius: 18px;
   }
 
   .hero {
-    min-height: 80vh;
+    min-height: 85vh;
+    padding: 35px 8px;
+  }
+
+  .eyebrow {
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 38px;
+  }
+
+  .crown {
+    font-size: 48px;
+  }
+
+  .small-heading {
+    font-size: 12px;
+    letter-spacing: 6px;
+  }
+
+  .hero h1 {
+    font-size: 76px;
   }
 
   .intro {
     font-size: 16px;
   }
 
-  .message-card {
-    padding: 30px 18px;
+  .cake {
+    font-size: 65px;
   }
 
-  .message-card h2,
+  .dedication {
+    font-size: 18px;
+  }
+
+  .gold-button {
+    padding: 18px 23px;
+    font-size: 13px;
+  }
+
+  .message-card {
+    padding: 35px 18px;
+  }
+
+  .message-card h2 {
+    font-size: 30px;
+  }
+
+  .message-card p {
+    font-size: 16px;
+  }
+
+  .memories {
+    padding: 50px 5px;
+  }
+
   .memories h2 {
-    font-size: 27px;
+    font-size: 29px;
   }
 
   .photo-grid {
@@ -396,7 +497,8 @@ h1 {
     height: 280px;
   }
 
-  .closing h2 {
-    font-size: 28px;
+  footer {
+    font-size: 10px;
+    letter-spacing: 3px;
   }
 }
