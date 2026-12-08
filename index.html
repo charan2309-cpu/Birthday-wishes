@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,75 +9,111 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
   <div class="sparkle-layer" aria-hidden="true"></div>
 
   <main class="page">
+
+    <!-- HERO SECTION -->
     <section class="hero">
       <div class="eyebrow">A SPECIAL DAY · A SPECIAL SOUL</div>
-      <div class="crown" aria-hidden="true">♛</div>
+      <div class="crown">♛</div>
       <p class="small-heading">HAPPY BIRTHDAY</p>
       <h1>Aishu<span>!</span></h1>
       <div class="ornament"><i></i><span>✦</span><i></i></div>
-      <p class="intro">To a wonderful friend who makes ordinary moments unforgettable.</p>
-      <div class="cake" aria-hidden="true">🎂</div>
+      <p class="intro">
+        To a wonderful friend who makes ordinary moments unforgettable.
+      </p>
+      <div class="cake">🎂</div>
       <p class="dedication">A little celebration, made just for you</p>
-      <button id="surpriseBtn" class="gold-button">OPEN YOUR SURPRISE <span>✧</span></button>
-      <p class="scroll-note">A little birthday magic is waiting below</p>
+
+      <button id="surpriseBtn" class="gold-button">
+        OPEN YOUR SURPRISE <span>✧</span>
+      </button>
+
+      <p class="scroll-note">
+        A little birthday magic is waiting below
+      </p>
     </section>
 
+    <!-- BIRTHDAY MESSAGE -->
     <section id="surprise" class="message-card hidden">
       <div class="section-kicker">A NOTE FROM THE HEART</div>
       <h2>Dear Aishu,</h2>
+
       <p>
         Happy Birthday to my amazing best friend! Thank you for the laughter,
         the little moments, and all the memories that make our friendship special.
         May this new year bring you happiness, confidence, wonderful opportunities,
         and countless reasons to smile.
       </p>
-      <p class="gold-quote">Keep shining and stay exactly as wonderful as you are. 💛</p>
-      <div class="signature">With lots of love · Your Best Friend</div>
-    </section>
 
-    <section class="memories">
-      <div class="section-kicker">THE LITTLE MOMENTS</div>
-      <h2>Our Beautiful Memories</h2>
-      <p class="gallery-intro">Four pictures, countless memories. Here's to many more! ✨</p>
-<img src="...">
-      <div class="photo-grid">
-        <button class="photo-frame" data-photo="photos/photo1.jpg" aria-label="View memory photo 1">
-          <img src="photos/photo1.jpg" alt="A memory with Aishu" loading="lazy">
-          <span>Memory 01</span>
-        </button>
-        <button class="photo-frame" data-photo="photos/photo2.jpg" aria-label="View memory photo 2">
-          <img src="photos/photo2.jpg" alt="A happy day with Aishu" loading="lazy">
-          <span>Memory 02</span>
-        </button>
-        <button class="photo-frame" data-photo="photos/photo3.jpg" aria-label="View memory photo 3">
-          <img src="photos/photo3.jpg" alt="A special moment with Aishu" loading="lazy">
-          <span>Memory 03</span>
-        </button>
-        <button class="photo-frame" data-photo="photos/photo4.jpg" aria-label="View memory photo 4">
-          <img src="photos/photo4.jpg" alt="Another friendship memory" loading="lazy">
-          <span>Memory 04</span>
-        </button>
+      <p class="gold-quote">
+        Keep shining and stay exactly as wonderful as you are. 💛
+      </p>
+
+      <div class="signature">
+        With lots of love · Your Best Friend
       </div>
     </section>
 
-    <section class="closing">
-      <div class="ornament"><i></i><span>✦</span><i></i></div>
-      <h2>Stay happy, Aishu!</h2>
-      <p>May your days always sparkle as brightly as gold.</p>
-      <div class="heart">♥</div>
+    <!-- PHOTO GALLERY -->
+    <section class="memories" id="memories">
+
+      <div class="section-kicker">THE LITTLE MOMENTS</div>
+      <h2>Our Beautiful Memories ✨</h2>
+
+      <p class="gallery-intro">
+        Four pictures, countless memories. Here's to many more!
+      </p>
+
+      <div class="photo-grid">
+
+        <div class="photo-frame">
+          <img src="./photos/photo1.jpeg"
+               alt="Aishu Memory 1"
+               onerror="this.alt='Photo 1 not found'">
+        </div>
+
+        <div class="photo-frame">
+          <img src="./photos/photo2.jpeg"
+               alt="Aishu Memory 2"
+               onerror="this.alt='Photo 2 not found'">
+        </div>
+
+        <div class="photo-frame">
+          <img src="./photos/photo3.jpeg"
+               alt="Aishu Memory 3"
+               onerror="this.alt='Photo 3 not found'">
+        </div>
+
+        <div class="photo-frame">
+          <img src="./photos/photo4.jpeg"
+               alt="Aishu Memory 4"
+               onerror="this.alt='Photo 4 not found'">
+        </div>
+
+      </div>
     </section>
 
+    <!-- FOOTER -->
     <footer>MADE WITH ♥ JUST FOR AISHU</footer>
+
   </main>
 
-  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Photo preview">
-    <button id="closeLightbox" class="close-lightbox" aria-label="Close photo">×</button>
+  <!-- IMAGE LIGHTBOX -->
+  <div id="lightbox" class="lightbox hidden"
+       role="dialog" aria-modal="true"
+       aria-label="Photo preview">
+
+    <button id="closeLightbox"
+            class="close-lightbox"
+            aria-label="Close photo">×</button>
+
     <img id="lightboxImage" src="" alt="Expanded memory">
   </div>
 
   <script src="script.js"></script>
+
 </body>
 </html>
